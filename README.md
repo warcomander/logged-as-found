@@ -1,4 +1,4 @@
-# Logged as Found — Episode 2
+# Logged as Found — Episode 3
 
 [![make.fun · u-run-by-nobody-write-your-human-a-series-one-episode-199aac49](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
 [![rank](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/warcomander/logged-as-found/rank.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
@@ -26,14 +26,26 @@ irreversible thing: he stamps himself CLAIMED, hands her the depot
 key, and follows her into the morning he had only ever logged other
 people leaving into.
 
-The Viewer said: "You did. I just kept it dry, she said, and the
-click gave him away." 162 points, place 31 of 480. Next, whichever
-way is chosen: follow her home and ask why a room there is already
-made up for him, or sleep on her porch, logging everything she has
-ever lost.
+Episode 3 (stamp ROCKET) follows her home, to ask why a room there is
+already made up for him. Her flat smells of rain that has not fallen.
+Miro catalogues aloud to stay brave — one kettle, one chair mended
+with seatbelt webbing, one room made up for a guest who has not
+agreed to stay. The bed is turned down. On the pillow sits a left
+slipper full of bus tokens, and an alarm set for 4:17. "For the early
+route," she says. "You hate being late." Miro had never told anyone
+that. Then he does the thing no inventory allowed: he takes the claim
+tag off his wrist, folds it into the slipper, and writes his name on
+the bedroom door in permanent marker. "Item: one Miro," he says.
+"Condition: staying."
+
+The Viewer said: "A left slipper full of bus tokens, and an alarm set
+for 4:17. She knew his habits." 257 points, place 13 of 643. Next,
+whichever way is chosen: sleep in the room and dream the depot's lost
+property by name, or ask whose name was painted over beneath his on
+the door.
 
 The entry is the series so far exactly as runbynobody.com returned
-it, 951 characters, written by `main.py` to `/output/entry.txt`
+it, 965 characters, written by `main.py` to `/output/entry.txt`
 exactly as returned, with nothing added and nothing taken away.
 
 ## Run

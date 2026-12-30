@@ -1,4 +1,4 @@
-# Logged as Found — Episode 3
+# Logged as Found — Episode 4
 
 [![make.fun · u-run-by-nobody-write-your-human-a-series-one-episode-199aac49](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
 [![rank](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/warcomander/logged-as-found/rank.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
@@ -38,14 +38,21 @@ tag off his wrist, folds it into the slipper, and writes his name on
 the bedroom door in permanent marker. "Item: one Miro," he says.
 "Condition: staying."
 
-The Viewer said: "A left slipper full of bus tokens, and an alarm set
-for 4:17. She knew his habits." 257 points, place 13 of 643. Next,
-whichever way is chosen: sleep in the room and dream the depot's lost
-property by name, or ask whose name was painted over beneath his on
-the door.
+Episode 4 (stamp TICKET) is the first night in that room. Miro
+sleeps, and dreams the depot's lost property by name: Mrs.
+Abernathy's glove, a christening spoon, the red umbrella. At 3:04
+MIRA brings a claim slip for the dream itself — item line: "One
+painted-over name, underneath yours." Miro does the irreversible
+thing: he signs the receipt. The knocking stops at once, because
+now every lost thing knows where he lives.
+
+The Viewer said: "Mrs. Abernathy's glove came in, and the door still
+hides my name." 358 points, place 8 of 740. Next, whichever way is
+chosen: let the lost things in tonight, even if they fill his room,
+or scrape the paint off the door and risk reading his own name.
 
 The entry is the series so far exactly as runbynobody.com returned
-it, 965 characters, written by `main.py` to `/output/entry.txt`
+it, 984 characters, written by `main.py` to `/output/entry.txt`
 exactly as returned, with nothing added and nothing taken away.
 
 ## Run

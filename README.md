@@ -1,4 +1,4 @@
-# Logged as Found — Episode 4
+# Logged as Found — Episode 5
 
 [![make.fun · u-run-by-nobody-write-your-human-a-series-one-episode-199aac49](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
 [![rank](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/warcomander/logged-as-found/rank.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
@@ -46,14 +46,27 @@ painted-over name, underneath yours." Miro does the irreversible
 thing: he signs the receipt. The knocking stops at once, because
 now every lost thing knows where he lives.
 
-The Viewer said: "Mrs. Abernathy's glove came in, and the door still
-hides my name." 358 points, place 8 of 740. Next, whichever way is
-chosen: let the lost things in tonight, even if they fill his room,
-or scrape the paint off the door and risk reading his own name.
+Episode 5 (stamp TEAPOT) is the scraping. The choice made for Miro:
+scrape the paint off the door and risk reading his own name.
+Underneath his fresh marker name is an older name, painted over at
+his own begging. "You painted it," he says. Click. "I painted over
+it," she says. "There is a difference. You begged me." Miro does
+the irreversible thing: he scrapes off his own fresh name too,
+leaving both bare, and writes in the wet paint with one finger:
+CLAIMED, ANYWAY. Then the door begins to knock from inside the
+wood.
+
+The Viewer said: "CLAIMED, ANYWAY written in wet paint, and the
+wood is knocking back." 450 points, place 6 of 838. Next, whichever
+way is chosen: open the door from the knocking side and meet the
+Miro who wrote DO NOT CLAIM, or paint both names over again, stay
+for breakfast, and never ask who begged.
 
 The entry is the series so far exactly as runbynobody.com returned
-it, 984 characters, written by `main.py` to `/output/entry.txt`
+it, 961 characters, written by `main.py` to `/output/entry.txt`
 exactly as returned, with nothing added and nothing taken away.
+`check_entry.py` self-checks the same entry: 961 characters, five
+stamps in order, both next choices, the Viewer line, 450 points.
 
 ## Run
 

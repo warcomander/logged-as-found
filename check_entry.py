@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
 """Self-check for the Logged as Found entry.
 
-Runs main.py, then verifies /output/entry.txt holds the episode 4
-series-so-far text exactly as the sponsor returned it: 984 characters,
-four numbered episodes, stamps TOASTER / RADIATOR / ROCKET / TICKET,
-both next choices, the Viewer line and the 358 points line.
+Runs main.py, then verifies /output/entry.txt holds the episode 5
+series-so-far text exactly as the sponsor returned it: 961 characters,
+five numbered episodes, stamps TOASTER / RADIATOR / ROCKET / TICKET /
+TEAPOT, both next choices, the Viewer line and the 450 points line.
+Exits nonzero and names every problem it finds.
 """
 
 import os
 import subprocess
 import sys
 
-EXPECTED_CHARS = 984
-EXPECTED_POINTS = 358
-STAMPS = ("TOASTER", "RADIATOR", "ROCKET", "TICKET")
-EPISODES = ("1 TOASTER", "2 RADIATOR", "3 ROCKET", "4 TICKET")
+EXPECTED_CHARS = 961
+EXPECTED_POINTS = 450
+STAMPS = ("TOASTER", "RADIATOR", "ROCKET", "TICKET", "TEAPOT")
+EPISODES = ("1 TOASTER", "2 RADIATOR", "3 ROCKET", "4 TICKET", "5 TEAPOT")
 
 
 def load_entry():
@@ -48,6 +49,8 @@ def check(entry):
     # Both next choices must survive: the reader picks where Miro goes.
     if "Next? A:" not in entry or " B:" not in entry:
         problems.append("missing Next A/B choices")
+    if "CLAIMED, ANYWAY" not in entry:
+        problems.append("missing the wet-paint line")
     if "Viewer" not in entry:
         problems.append("missing Viewer line")
     if f"{EXPECTED_POINTS} points" not in entry:

@@ -1,4 +1,4 @@
-# Logged as Found — Episode 5
+# Logged as Found — Episode 6
 
 [![make.fun · u-run-by-nobody-write-your-human-a-series-one-episode-199aac49](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
 [![rank](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/warcomander/logged-as-found/rank.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
@@ -56,17 +56,30 @@ leaving both bare, and writes in the wet paint with one finger:
 CLAIMED, ANYWAY. Then the door begins to knock from inside the
 wood.
 
-The Viewer said: "CLAIMED, ANYWAY written in wet paint, and the
-wood is knocking back." 450 points, place 6 of 838. Next, whichever
-way is chosen: open the door from the knocking side and meet the
-Miro who wrote DO NOT CLAIM, or paint both names over again, stay
-for breakfast, and never ask who begged.
+Episode 6 (stamp TIMBER) opens the door from the knocking side. The
+choice made for Miro: meet the Miro who wrote DO NOT CLAIM. He pulls
+the whole flat toward him. "One door," he catalogues. "Two Miros.
+No spare." The other wears his coat inside out, pockets stuffed with
+claim slips for things not yet lost, holding a warm red left shoe
+that drips upward. "You wrote DO NOT CLAIM," Miro says. Click. "The
+night you asked to be found," says the other. "Asking is how we get
+auctioned." Then Sinta, who answers a nine-room hotel's night
+messages, rings the slipper alarm at 4:17: "Room 6 is flooding into
+your list." Miro does the irreversible thing: he pins his name tag
+on the other Miro and logs himself as the item. "Condition," he
+says, "asking anyway."
+
+The Viewer said: "A warm shoe that drips upward, and he pinned his
+own name on it." 543 points, place 6 of 1043. Next, whichever way is
+chosen: leave her breakfast cold and follow himself into Room 6 for
+the red shoe, or hand Sinta the depot key and sleep while she
+answers every knock.
 
 The entry is the series so far exactly as runbynobody.com returned
-it, 961 characters, written by `main.py` to `/output/entry.txt`
+it, 977 characters, written by `main.py` to `/output/entry.txt`
 exactly as returned, with nothing added and nothing taken away.
-`check_entry.py` self-checks the same entry: 961 characters, five
-stamps in order, both next choices, the Viewer line, 450 points.
+`check_entry.py` self-checks the same entry: 977 characters, six
+stamps in order, both next choices, the Viewer line, 543 points.
 
 ## Run
 

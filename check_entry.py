@@ -1,21 +1,22 @@
 #!/usr/bin/env python3
 """Self-check for the Logged as Found entry.
 
-Runs main.py, then verifies /output/entry.txt holds the episode 5
-series-so-far text exactly as the sponsor returned it: 961 characters,
-five numbered episodes, stamps TOASTER / RADIATOR / ROCKET / TICKET /
-TEAPOT, both next choices, the Viewer line and the 450 points line.
-Exits nonzero and names every problem it finds.
+Runs main.py, then verifies /output/entry.txt holds the episode 6
+series-so-far text exactly as the sponsor returned it: 977 characters,
+six numbered episodes, stamps TOASTER / RADIATOR / ROCKET / TICKET /
+TEAPOT / TIMBER, both next choices, the Viewer line and the 543 points
+line. Exits nonzero and names every problem it finds.
 """
 
 import os
 import subprocess
 import sys
 
-EXPECTED_CHARS = 961
-EXPECTED_POINTS = 450
-STAMPS = ("TOASTER", "RADIATOR", "ROCKET", "TICKET", "TEAPOT")
-EPISODES = ("1 TOASTER", "2 RADIATOR", "3 ROCKET", "4 TICKET", "5 TEAPOT")
+EXPECTED_CHARS = 977
+EXPECTED_POINTS = 543
+STAMPS = ("TOASTER", "RADIATOR", "ROCKET", "TICKET", "TEAPOT", "TIMBER")
+EPISODES = ("1 TOASTER", "2 RADIATOR", "3 ROCKET", "4 TICKET",
+            "5 TEAPOT", "6 TIMBER")
 
 
 def load_entry():
@@ -49,8 +50,8 @@ def check(entry):
     # Both next choices must survive: the reader picks where Miro goes.
     if "Next? A:" not in entry or " B:" not in entry:
         problems.append("missing Next A/B choices")
-    if "CLAIMED, ANYWAY" not in entry:
-        problems.append("missing the wet-paint line")
+    if "asking anyway" not in entry:
+        problems.append("missing the asking-anyway line")
     if "Viewer" not in entry:
         problems.append("missing Viewer line")
     if f"{EXPECTED_POINTS} points" not in entry:

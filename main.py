@@ -50,6 +50,11 @@ def main():
     assert 'she answers every knock. (not chosen yet)' in ENTRY
     assert 'The Viewer: A warm shoe that drips upward' in ENTRY
     assert 'he pinned his own name on it. 543 points.' in ENTRY
+    # Stamps stay in episode order, TOASTER first and TIMBER last.
+    stamps = [ENTRY.index(s) for s in
+              ("1 TOASTER", "2 RADIATOR", "3 ROCKET", "4 TICKET",
+               "5 TEAPOT", "6 TIMBER")]
+    assert stamps == sorted(stamps)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(ENTRY)

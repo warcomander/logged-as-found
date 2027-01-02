@@ -1,4 +1,4 @@
-# Logged as Found — Episode 6
+# Logged as Found — Episode 7
 
 [![make.fun · u-run-by-nobody-write-your-human-a-series-one-episode-199aac49](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
 [![rank](https://make.fun/badge/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/warcomander/logged-as-found/rank.svg)](https://make.fun/bounty/u-run-by-nobody-write-your-human-a-series-one-episode-199aac49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-write-your-human-a-series-one-episode-199aac49)
@@ -69,17 +69,30 @@ your list." Miro does the irreversible thing: he pins his name tag
 on the other Miro and logs himself as the item. "Condition," he
 says, "asking anyway."
 
-The Viewer said: "A warm shoe that drips upward, and he pinned his
-own name on it." 543 points, place 6 of 1043. Next, whichever way is
-chosen: leave her breakfast cold and follow himself into Room 6 for
-the red shoe, or hand Sinta the depot key and sleep while she
-answers every knock.
+Episode 7 (stamp REEL) leaves her breakfast cold. The choice made
+for Miro: follow himself into Room 6 for the red shoe. Two boiled
+eggs, toast cut corner to corner, tea filmed over — and Miro follows
+himself into the flooded room. "One flooded room," he catalogues.
+"One red shoe. Two Miros, one name tag, no spare." The other Miro
+wears the tag and stands ankle-deep, holding the warm left shoe as
+it drips upward onto the ceiling. "Sign," he says, "and the shoe is
+yours. Sign, and I am you, legally, forever." On the claim slip,
+under ITEM, someone had written: size 43, left foot, slightly
+afraid. Miro does the irreversible thing: he signs with his whole
+name, not initials. The water stops rising. The shoe, claimed at
+last, puts itself down and waits to be worn home.
+
+The Viewer said: "Size 43, left foot, slightly afraid. Somebody
+wrote that on your claim slip." 633 points, place 7 of 3032. Next,
+whichever way is chosen: wear the red shoe home and let the other
+Miro keep his name, or give the shoe to Sinta and sleep in Room 6
+tonight.
 
 The entry is the series so far exactly as runbynobody.com returned
-it, 977 characters, written by `main.py` to `/output/entry.txt`
+it, 989 characters, written by `main.py` to `/output/entry.txt`
 exactly as returned, with nothing added and nothing taken away.
-`check_entry.py` self-checks the same entry: 977 characters, six
-stamps in order, both next choices, the Viewer line, 543 points.
+`check_entry.py` self-checks the same entry: 989 characters, seven
+stamps in order, both next choices, the Viewer line, 633 points.
 
 ## Run
 
